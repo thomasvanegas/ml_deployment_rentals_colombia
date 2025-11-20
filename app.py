@@ -24,7 +24,7 @@ modelo, min_max_scaler, variables = pickle.load(open(filename, 'rb'))
 # INTERFAZ GRAFICA (SE DEJA VACIA)
 import streamlit as st
 
-st.title('Predicción de precio de arrendameintos en Bogotá D.C. y Medellín')
+st.title('Predicción de precio de arrendamientos en Bogotá D.C. y Medellín')
 
 area = st.slider('Área', min_value=10, max_value=250, value=70, step=1)
 rooms = st.slider('Número de Habitaciones', min_value=1, max_value=5, value=1, step=1)
