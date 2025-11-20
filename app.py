@@ -31,10 +31,11 @@ rooms = st.slider('Número de Habitaciones', min_value=1, max_value=5, value=1, 
 baths = st.slider('Número de baños', min_value=0, max_value=5, value=2, step=1)
 garages = st.slider('Cantidad de Garajes', min_value=0, max_value=4, value=1, step=1)
 city = st.selectbox('Ciudad', ['Medellín', 'Bogotá D.C.'])
+neighborhood = st.selectbox('Barrio', ['CASTROPOL', 'EL TESORO', 'CHICO NORTE', 'CHICO', 'LA FLORIDA', 'LOS NARANJOS', 'SANTA BARBARA CENTRAL', 'SANTA BARBARA OCCIDENTAL', 'SANTA BIBIANA', 'SANTA MARIA DE LOS ANGELES', 'ALEJANDRIA', 'SAN PATRICIO', 'LOS ROSALES', 'LAURELES', 'PATIO BONITO', 'LOS BALSOS No 1', 'EL POBLADO', 'MOLINOS NORTE', 'BELLAVISTA', 'SAN LUCAS', 'CHICO NORTE II', 'CHICO NORTE III', 'CHICO NORTE ET III' ])
 
 #Dataframe => Ejecutar con Streamlit
-datos = [[area, rooms, baths, garages, city]]
-data = pd.DataFrame(datos, columns=['area', 'rooms','baths','garages','city']) #Dataframe con los mismos nombres de variables
+datos = [[area, rooms, baths, garages, city, neighborhood]]
+data = pd.DataFrame(datos, columns=['area', 'rooms','baths','garages','city','neighborhood']) #Dataframe con los mismos nombres de variables
 
 #Se realiza la preparación
 data_preparada = data.copy()
